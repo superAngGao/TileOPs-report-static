@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "date": "20261130_030311",
+    "commit": "0b53509b23100b49bcae2a400c1550fa3dd752ba",
+    "generated_at": "2026-11-30T03:03:11.698103+00:00"
+  },
+  "test": {
+    "total_ops": 0,
+    "total_cases": 0,
+    "passed_cases": 0,
+    "failed_cases": 0,
+    "skipped_cases": 0,
+    "ops": {}
+  },
+  "bench": {
+    "total_ops": 0,
+    "total_configs": 0,
+    "ops": {},
+    "failures": []
+  },
+  "categories": {},
+  "baseline_alerts": [],
+  "regressions": [],
+  "improvements": []
+}
